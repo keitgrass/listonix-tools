@@ -106,7 +106,7 @@
     <!-- PPC -->
     <fieldset data-for="ppc-audit managed">
       <legend>Your ads</legend>
-      <label for="ppcasins">ASINs you advertise *</label><input id="ppcasins" name="ppc_asins" data-req placeholder="B0XXXXXXXX, B0YYYYYYYY">
+      <label for="ppcasins" id="ppcasinsLabel">ASINs you advertise *</label><input id="ppcasins" name="ppc_asins" data-req placeholder="B0XXXXXXXX, B0YYYYYYYY">
       <div class="row">
         <div><label for="spend">Monthly ad spend (USD) *</label><input id="spend" name="monthly_ad_spend" data-req inputmode="decimal" placeholder="e.g. 1500"></div>
         <div><label for="margin">Price and profit margin before ads *</label><input id="margin" name="price_margin" data-req placeholder="e.g. $29.99, 35%"></div>
@@ -137,7 +137,7 @@
   <section id="done" class="done" hidden>
     <h2>Got it. We're on it.</h2>
     <p id="doneText">You'll get your delivery by email.</p>
-    <p>Questions in the meantime? Just reply to your order confirmation email.</p>
+    <p id="doneHelp">Questions in the meantime? Just reply to your order confirmation email.</p>
   </section>
 
   <p class="small">Your details are used only to deliver this order. Ad and listing data you share stays private and is never shown to anyone else.</p>
@@ -152,7 +152,7 @@
     'aplus':     { name:'Rewrite + A+ copy', price:'$249', hours:72, h1:"Let's build your product page copy", step2:'We write your listing and A+ copy, plus a brief for every gallery image.', step3:'Everything ready for you and your designer within 72 hours.' },
     'holiday':   { name:'Holiday Quick Fix', price:'$79', hours:24, h1:"Let's get you gift-ready", step2:'We add a gift angle to your title and bullets without losing your ranking keywords.', step3:'Ready to paste within 24 hours.' },
     'ppc-audit': { name:'PPC audit', price:'$99', hours:48, h1:"Let's find your wasted ad spend", step2:'We analyze every search term, bid and campaign in your report.', step3:'Report and ready-to-upload fixes within 48 hours.' },
-    'managed':   { name:'Managed PPC', price:'from $399/month', hours:24, h1:"Let's talk about your ads", step2:'We review your account and confirm the plan with you before anything changes.', step3:'You hear back within 24 hours with next steps.' }
+    'managed':   { name:'Managed PPC', price:'$149/month, first month $79', hours:24, h1:"Let's talk about your ads", step2:'We look at your numbers and tell you what we would change first.', step3:'You hear back within 24 hours with next steps.' }
   };
 
   const params = new URLSearchParams(location.search);
@@ -167,7 +167,10 @@
   $('step2').textContent = P.step2;
   $('step3').textContent = P.step3;
   if (pkg === 'managed') {
-    $('lead').textContent = "Tell us about your account. We'll review it and reply within 24 hours with a plan and your subscription link.";
+    $('lead').textContent = "Tell us about your account. We'll look at it and reply within 24 hours with a plan and a payment link. You pay nothing today.";
+    $('ppcasinsLabel').textContent = 'The ASIN you want us to work on *';
+    $('ppcasins').placeholder = 'B0XXXXXXXX';
+    if (!paid) $('doneHelp').textContent = 'Questions in the meantime? Email hello@fixmyasin.com.';
   }
 
   // Show only the fieldsets for this package; required only when visible
@@ -212,7 +215,7 @@
       $('f').hidden = true;
       $('intro').hidden = true;
       $('doneText').textContent = pkg === 'managed'
-        ? 'We’ll review your account and email you within 24 hours with a plan and next steps.'
+        ? 'We’ll look at your details and email you within 24 hours with a plan and next steps.'
         : 'Your ' + P.name.toLowerCase() + ' will arrive at ' + data.email + ' by ' + eta(P.hours) + '.';
       $('done').hidden = false;
       window.scrollTo({ top:0, behavior:'smooth' });
