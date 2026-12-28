@@ -7,7 +7,7 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <title>FixMyASIN | Amazon listing copy and PPC for growing brands</title>
-<meta name="description" content="Fix the listing and the ads behind your ASIN. Written by an Amazon seller, not a template: free listing score, $19.99 full listing report, listing rewrites and Amazon PPC from $149/month.">
+<meta name="description" content="Fix the listing and the ads behind your ASIN. Written by an Amazon seller, not a template: free listing score, $19.99 full listing report, listing rewrites for $99 and Amazon PPC for $149/month.">
 <link rel="canonical" href="https://fixmyasin.com/">
 <link rel="canonical" href="https://fixmyasin.com/">
 <meta property="og:title" content="FixMyASIN | Amazon listings that actually sell">
@@ -216,29 +216,28 @@
   .feature-text-dark { font-size: 13px; color: #333; line-height: 1.45; }
   .note { font-size: 11px; color: #777; margin: auto 0 0; padding-top: 14px; line-height: 1.45; }
   .card.free .note { color: #5f6d1c; }
-  .ppc-wrap { margin-top: 72px; background: #141414; border-radius: 28px; padding: 64px 40px; }
+  .px-track { margin-top: 80px; }
+  .ppc-wrap { margin-top: 0; background: #141414; border-radius: 28px; padding: 64px 40px; }
   .ppc-head { text-align: center; max-width: 680px; margin: 0 auto 36px; }
   .ppc-eyebrow { font-size: 12px; letter-spacing: 0.1em; color: #c8f135; text-transform: uppercase; margin: 0 0 12px; font-weight: 600; }
   .ppc-title { font-size: 40px; font-weight: 700; color: #fff; line-height: 1.15; margin: 0 0 14px; text-wrap: balance; }
   .ppc-sub { font-size: 16px; color: #a0a0a0; line-height: 1.6; margin: 0; }
-  .ppc-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; max-width: 900px; margin: 0 auto; }
+  .ppc-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 16px; max-width: 900px; margin: 0 auto; }
   .ppc-grid .card { background: #1d1d1d; }
-  .ppc-steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; max-width: 900px; margin: 40px auto 0; }
+  .ppc-steps { display: grid; gap: 16px; }
   .ppc-step { background: #1d1d1d; border: 1px solid #2a2a2a; border-radius: 14px; padding: 20px; }
   .ppc-step-num { width: 32px; height: 32px; border-radius: 50%; background: #c8f135; color: #1a1a1a; font-weight: 700; font-size: 14px; display: flex; align-items: center; justify-content: center; margin-bottom: 12px; }
   .ppc-step-title { font-size: 15px; font-weight: 600; color: #fff; margin: 0 0 6px; }
   .ppc-step-text { font-size: 13px; color: #a0a0a0; line-height: 1.5; margin: 0; }
   .ppc-need { max-width: 900px; margin: 40px auto 0; background: #f5ffd6; border-radius: 16px; padding: 28px 24px; }
-  .ppc-need h3 { font-size: 20px; font-weight: 700; color: #1a1a1a; margin: 0 0 6px; }
-  .ppc-need-sub { font-size: 13px; color: #555; margin: 0 0 20px; }
-  .ppc-need-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; }
-  .ppc-need-label { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: #5f6d1c; margin: 0 0 10px; font-weight: 700; }
+  .ppc-need h3 { font-size: 20px; font-weight: 700; color: #1a1a1a; margin: 0 0 16px; }
+  .ppc-need-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 4px 40px; }
   .ppc-need ol { margin: 0; padding-left: 20px; }
   .ppc-need li { font-size: 13px; color: #333; line-height: 1.55; margin-bottom: 10px; }
   .ppc-need li b { color: #1a1a1a; }
   .ppc-path { display: block; font-size: 12px; color: #666; margin-top: 2px; }
   .ppc-fine { max-width: 900px; margin: 20px auto 0; font-size: 12px; color: #8a8a8a; line-height: 1.6; text-align: center; }
-  @media (max-width: 760px) { .px-section { padding: 56px 16px; } .px-title, .ppc-title { font-size: 28px; } .ppc-wrap { margin-top: 48px; padding: 40px 16px; border-radius: 20px; } .tagline, .tagline-dark { min-height: 0; } .badge-spacer { display: none; } }
+  @media (max-width: 760px) { .px-section { padding: 56px 16px; } .px-title, .ppc-title { font-size: 28px; } .px-track { margin-top: 56px; } .ppc-wrap { padding: 40px 16px; border-radius: 20px; } .tagline, .tagline-dark { min-height: 0; } .badge-spacer { display: none; } }
   @media (prefers-reduced-motion: reduce) { .card { transition: none; } .card:hover { transform: none; } }
 
   /* Visual design upsell */
@@ -470,8 +469,8 @@
   <div class="hiw-steps">
     <div class="hiw-step">
       <div class="step-num">1</div>
-      <p class="step-title">Pick a package</p>
-      <p class="step-desc">Pay online, then fill in a short form with your ASIN and product facts. About 5 minutes.</p>
+      <p class="step-title">Pick a service</p>
+      <p class="step-desc">Fill in a short form with your ASIN and a few facts. About 5 minutes.</p>
     </div>
     <div class="hiw-step">
       <div class="step-num">2</div>
@@ -490,8 +489,71 @@
 <div class="px-inner">
   <div class="px-head">
     <p class="px-eyebrow">Pricing</p>
-    <h2 class="px-title">Pay once. Get it in days, not weeks.</h2>
-    <p class="px-sub">No retainers for listing work. Start free, and only pay when you want it done for you. Secure checkout by Stripe; questions first? <a href="#get-in-touch" style="color:#5f6d1c">Ask us</a>.</p>
+    <h2 class="px-title">Fix your ads or fix your listing</h2>
+    <p class="px-sub">Ads are a monthly service you can stop any time. Listing work is a one-time price. Questions first? <a href="#get-in-touch" style="color:#5f6d1c">Ask us</a>.</p>
+  </div>
+
+  <div class="ppc-wrap" id="ppc">
+    <div class="ppc-head">
+      <p class="ppc-eyebrow">1. Your ads · monthly</p>
+      <h3 class="ppc-title">Stop paying for clicks that never convert</h3>
+      <p class="ppc-sub">Wasted search terms, overlapping campaigns and missing negatives quietly eat your margin. Agencies charge a lot to fix that. I do it for one ASIN at a small-seller price, every week.</p>
+    </div>
+
+    <div class="ppc-grid">
+      <div class="card featured">
+        <div class="badge">First month $79</div>
+        <p class="plan-name">Managed PPC</p>
+        <p class="price"><span>$</span>149<small> per month</small></p>
+        <p class="tagline">Weekly PPC work on one ASIN, checked by a seller. First month $79, no contract.</p>
+        <a href="/start/?pkg=managed" class="btn">Start with one ASIN</a>
+        <hr class="divider">
+        <p class="section-label">What you get</p>
+        <div class="feature"><span class="check">✓</span><span class="feature-text">First, a full check of your last 60 days: what you wasted and where</span></div>
+        <div class="feature"><span class="check">✓</span><span class="feature-text">Search terms that spend and never sell, blocked with negatives</span></div>
+        <div class="feature"><span class="check">✓</span><span class="feature-text">Bid changes every week, up or down, based on your margin</span></div>
+        <div class="feature"><span class="check">✓</span><span class="feature-text">Search terms that sell, moved into exact match</span></div>
+        <div class="feature"><span class="check">✓</span><span class="feature-text">One file with all the changes, ready to upload to Amazon Ads</span></div>
+        <div class="feature"><span class="check">✓</span><span class="feature-text">A short note in plain English: what changed and why</span></div>
+        <p class="note">No payment now. Send your details, I look at your numbers and reply within 24 hours. More than one ASIN? Ask for a price.</p>
+      </div>
+
+      <div class="ppc-steps">
+        <div class="ppc-step">
+          <div class="ppc-step-num">1</div>
+          <p class="ppc-step-title">Send your report</p>
+          <p class="ppc-step-text">Once a week you download two files from Amazon Ads and send them over. No account access, no passwords.</p>
+        </div>
+        <div class="ppc-step">
+          <div class="ppc-step-num">2</div>
+          <p class="ppc-step-title">I go through the numbers</p>
+          <p class="ppc-step-text">Software sorts the search terms and spend. I check every bid and negative myself before it goes to you.</p>
+        </div>
+        <div class="ppc-step">
+          <div class="ppc-step-num">3</div>
+          <p class="ppc-step-title">You upload the changes</p>
+          <p class="ppc-step-text">You get one ready file and a short note on what changed and why. Nothing goes live until you upload it.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="ppc-need">
+      <h3>What I need from you</h3>
+      <ol class="ppc-need-list">
+        <li><b>Search term report</b>, last 60 days the first time, then once a week<span class="ppc-path">Amazon Ads → Reports → Create report → Sponsored Products → Search term → Download</span></li>
+        <li><b>Your bulk file</b>, once a week<span class="ppc-path">Campaign Manager → Bulk operations → Create spreadsheet → Download</span></li>
+        <li><b>The ASIN to work on</b>, its price and your margin</li>
+        <li><b>Your monthly ad budget and main goal:</b> launch and rank, grow profit, or clear inventory</li>
+      </ol>
+    </div>
+
+    <p class="ppc-fine">Ad spend is paid by you directly to Amazon; we never handle your payment details. Results depend on your product, price and competition, so we don't guarantee specific ACoS or sales figures.</p>
+  </div>
+
+  <div class="px-head px-track" id="listing">
+    <p class="px-eyebrow">2. Your listing · one-time</p>
+    <h3 class="px-title">Pay once. Get it in days, not weeks.</h3>
+    <p class="px-sub">Start with the free score, and only pay when you want more.</p>
   </div>
 
   <div class="pricing-wrap">
@@ -510,9 +572,9 @@
     </div>
 
     <div class="card featured">
-      <div class="badge">Most popular</div>
+      <div class="badge">Do it yourself</div>
       <p class="plan-name">Full listing report</p>
-      <p class="price"><span>$</span>19.99</p>
+      <p class="price"><span>$</span>19.99<small> one-time</small></p>
       <p class="tagline">Every issue in your listing, a rewritten title and bullets, and a check against your top competitors.</p>
       <a href="/report/" class="btn">Get my report</a>
       <hr class="divider">
@@ -521,15 +583,15 @@
       <div class="feature"><span class="check">✓</span><span class="feature-text">Rewritten title and bullet suggestions</span></div>
       <div class="feature"><span class="check">✓</span><span class="feature-text">Missing keywords</span></div>
       <div class="feature"><span class="check">✓</span><span class="feature-text">Quick comparison with top competitors</span></div>
-      <p class="note">$19.99 credited toward any package.</p>
+      <p class="note">$19.99 credited toward a rewrite or managed PPC.</p>
     </div>
 
     <div class="card">
-      <div class="badge-ghost">Best value</div>
+      <div class="badge-ghost">Done for you</div>
       <p class="plan-name">Listing rewrite</p>
-      <p class="price"><span>$</span>149</p>
+      <p class="price"><span>$</span>99<small> one-time</small></p>
       <p class="tagline">Title, bullets, description and backend keywords rebuilt by a seller to rank and convert.</p>
-      <a href="https://buy.stripe.com/9B614pb4md3F6YH3SS73G01" class="btn-outline">Get started</a>
+      <a href="/start/?pkg=rewrite&amp;request=1" class="btn-outline">Get started</a>
       <hr class="divider">
       <p class="section-label">What's included</p>
       <div class="feature"><span class="check">✓</span><span class="feature-text">SEO-optimized title</span></div>
@@ -542,9 +604,9 @@
     <div class="card">
       <div class="badge-ghost">Complete</div>
       <p class="plan-name">Rewrite + A+ copy</p>
-      <p class="price"><span>$</span>249</p>
+      <p class="price"><span>$</span>199<small> one-time</small></p>
       <p class="tagline">The full written side of your product page, plus a clear brief for your images.</p>
-      <a href="https://buy.stripe.com/14AdRbegy9Rt2Irahg73G02" class="btn-outline">Get started</a>
+      <a href="/start/?pkg=aplus&amp;request=1" class="btn-outline">Get started</a>
       <hr class="divider">
       <p class="section-label">Everything in Rewrite, plus</p>
       <div class="feature"><span class="check">✓</span><span class="feature-text">A+ Content copy: headlines and module text</span></div>
@@ -571,94 +633,6 @@
       <ul class="vis-list"><li>A+ and Premium A+</li><li>Brand Story</li><li>Amazon Storefront</li><li>Full visual package</li></ul>
       <a class="vis-btn" href="/quote/?type=aplus">Describe your project →</a>
     </div>
-  </div>
-
-  <div class="ppc-wrap" id="ppc">
-    <div class="ppc-head">
-      <p class="ppc-eyebrow">Amazon PPC</p>
-      <h2 class="ppc-title">Stop paying for clicks that never convert</h2>
-      <p class="ppc-sub">Wasted search terms, overlapping campaigns and missing negatives quietly eat your margin. Agencies charge a lot to fix that. I do it for one ASIN at a small-seller price, every week.</p>
-    </div>
-
-    <div class="ppc-grid">
-      <div class="card featured">
-        <div class="badge">First month $79</div>
-        <p class="plan-name">Managed PPC</p>
-        <p class="price"><span>$</span>149<small> /month</small></p>
-        <p class="tagline">Weekly PPC work on one ASIN, checked by a seller. First month $79, no contract.</p>
-        <a href="/start/?pkg=managed" class="btn">Start with one ASIN</a>
-        <hr class="divider">
-        <p class="section-label">What you get every week</p>
-        <div class="feature"><span class="check">✓</span><span class="feature-text">Search terms that spend and never sell, blocked with negatives</span></div>
-        <div class="feature"><span class="check">✓</span><span class="feature-text">Bid changes, up or down, based on your margin</span></div>
-        <div class="feature"><span class="check">✓</span><span class="feature-text">Search terms that sell, moved into exact match</span></div>
-        <div class="feature"><span class="check">✓</span><span class="feature-text">One file with all the changes, ready to upload to Amazon Ads</span></div>
-        <div class="feature"><span class="check">✓</span><span class="feature-text">A short note in plain English: what changed and why</span></div>
-        <div class="feature"><span class="check">✓</span><span class="feature-text">Every change checked by me before you get it</span></div>
-        <p class="note">No payment now. Send your details, I look at your numbers and reply within 24 hours. More than one ASIN? Ask for a price.</p>
-      </div>
-
-      <div class="card">
-        <div class="badge-ghost">One-time</div>
-        <p class="plan-name">PPC audit</p>
-        <p class="price"><span>$</span>99</p>
-        <p class="tagline">A line-by-line review of your last 60 days of Sponsored Products data, with the fixes ready to upload.</p>
-        <a href="https://buy.stripe.com/14A9AV5K20gT96P75473G03" class="btn-outline">Order my audit</a>
-        <hr class="divider">
-        <p class="section-label">What you get in 48 hours</p>
-        <div class="feature"><span class="check">✓</span><span class="feature-text">Total wasted spend in dollars, broken down by campaign</span></div>
-        <div class="feature"><span class="check">✓</span><span class="feature-text">Your 20 most expensive search terms with zero sales</span></div>
-        <div class="feature"><span class="check">✓</span><span class="feature-text">Negative keywords as a ready-to-upload bulk file</span></div>
-        <div class="feature"><span class="check">✓</span><span class="feature-text">New bids for your 20 biggest keywords</span></div>
-        <div class="feature"><span class="check">✓</span><span class="feature-text">Winning search terms to move into exact match</span></div>
-        <div class="feature"><span class="check">✓</span><span class="feature-text">A one-page plan: what to change this week, in order</span></div>
-        <p class="note">$99 credited toward managed PPC if you start within 30 days.</p>
-      </div>
-    </div>
-
-    <div class="ppc-steps">
-      <div class="ppc-step">
-        <div class="ppc-step-num">1</div>
-        <p class="ppc-step-title">Send your report</p>
-        <p class="ppc-step-text">Once a week you download two files from Amazon Ads and send them over. No account access, no passwords.</p>
-      </div>
-      <div class="ppc-step">
-        <div class="ppc-step-num">2</div>
-        <p class="ppc-step-title">I go through the numbers</p>
-        <p class="ppc-step-text">Software sorts the search terms and spend. I check every bid and negative myself before it goes to you.</p>
-      </div>
-      <div class="ppc-step">
-        <div class="ppc-step-num">3</div>
-        <p class="ppc-step-title">You upload the changes</p>
-        <p class="ppc-step-text">You get one ready file and a short note on what changed and why. Nothing goes live until you upload it.</p>
-      </div>
-    </div>
-
-    <div class="ppc-need">
-      <h3>What we need from you</h3>
-      <p class="ppc-need-sub">We keep it simple. Here's everything, so there's no back-and-forth.</p>
-      <div class="ppc-need-grid">
-        <div>
-          <p class="ppc-need-label">For the PPC audit</p>
-          <ol>
-            <li><b>Search term report, last 60 days</b><span class="ppc-path">Amazon Ads → Reports → Create report → Sponsored Products → Search term → Download</span></li>
-            <li><b>Your bulk file</b> (optional, makes the audit sharper)<span class="ppc-path">Campaign Manager → Bulk operations → Create spreadsheet → Download</span></li>
-            <li><b>Price and profit margin</b> of the products, so we know your break-even ACoS</li>
-          </ol>
-        </div>
-        <div>
-          <p class="ppc-need-label">For managed PPC</p>
-          <ol>
-            <li><b>Search term report and bulk file, once a week</b><span class="ppc-path">The same two downloads as for the audit. We'll walk you through it the first time.</span></li>
-            <li><b>The ASIN to work on</b>, its price and your margin</li>
-            <li><b>Monthly ad budget</b> you're comfortable with</li>
-            <li><b>Your main goal:</b> launch and rank, grow profit, or clear inventory</li>
-          </ol>
-        </div>
-      </div>
-    </div>
-
-    <p class="ppc-fine">Ad spend is paid by you directly to Amazon; we never handle your payment details. Results depend on your product, price and competition, so we don't guarantee specific ACoS or sales figures.</p>
   </div>
 </div>
 </section>
@@ -693,11 +667,11 @@
       </div>
       <div class="faq-item">
         <button class="faq-question" type="button" aria-expanded="false">How fast will I get my work?<span class="faq-icon" aria-hidden="true">+</span></button>
-        <div class="faq-answer">The Full Listing Report opens on screen once you submit your listing. A listing rewrite takes 48 hours, Rewrite + A+ copy takes 72 hours, and a PPC audit takes 48 hours. For managed PPC you hear back within 24 hours of sending your details, then you get changes every week.</div>
+        <div class="faq-answer">The Full Listing Report opens on screen once you submit your listing. A listing rewrite takes 48 hours and Rewrite + A+ copy takes 72 hours, counted from payment. For managed PPC you hear back within 24 hours of sending your details, then you get changes every week.</div>
       </div>
       <div class="faq-item">
         <button class="faq-question" type="button" aria-expanded="false">What do I need to send you?<span class="faq-icon" aria-hidden="true">+</span></button>
-        <div class="faq-answer">For listings: your ASIN, current title and bullets, and the product facts (materials, size, what's in the box). For a PPC audit: your search term report from the last 60 days. For managed PPC: the same report and your bulk file, once a week. A short form asks for exactly what your package needs.</div>
+        <div class="faq-answer">For listings: your ASIN, current title and bullets, and the product facts (materials, size, what's in the box). For managed PPC: your search term report and bulk file, once a week. A short form asks for exactly what your service needs.</div>
       </div>
       <div class="faq-item">
         <button class="faq-question" type="button" aria-expanded="false">Do you need my Seller Central password?<span class="faq-icon" aria-hidden="true">+</span></button>
@@ -742,10 +716,9 @@
       <div class="form-full">
         <select name="package" id="pkgSelect" aria-label="Which service are you interested in?">
           <option value="" disabled selected>Which service are you interested in?</option>
-          <option value="rewrite">Listing rewrite — $149</option>
-          <option value="rewrite-aplus">Rewrite + A+ copy — $249</option>
-          <option value="ppc-audit">PPC audit — $99</option>
           <option value="managed-ppc">Managed PPC — $149/month, first month $79</option>
+          <option value="rewrite">Listing rewrite — $99 one-time</option>
+          <option value="rewrite-aplus">Rewrite + A+ copy — $199 one-time</option>
           <option value="images">Listing images — from $499</option>
           <option value="aplus-design">A+ / Brand Story design — quote</option>
           <option value="not-sure">Not sure yet</option>
