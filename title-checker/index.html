@@ -192,7 +192,7 @@
       '<div class="upsell"><h3>Want the rest of the listing to match?</h3>' +
       '<p>The Full Listing Report checks your bullets and keywords too, and rewrites everything ready to paste. Or let us do it for you.</p>' +
       '<a class="btn" href="/report/">Get the full report for $19.99 →</a>' +
-      '<p class="small" style="color:#888">$19.99 is credited toward any package. <a href="/#pricing" style="color:#c8f135">Listing rewrite from $149</a>.</p></div>' +
+      '<p class="small" style="color:#888">$19.99 is credited toward a rewrite or managed PPC. <a href="/#listing" style="color:#c8f135">Listing rewrite for $99</a>.</p></div>' +
       '<div class="actions"><button class="btn ghost" type="button" id="again">Check another title</button></div>';
     $('out').querySelectorAll('[data-copy]').forEach(function(b){ b.addEventListener('click', function(){
       var t = b.getAttribute('data-copy'); (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(function(){ b.textContent = 'Copied'; }).catch(function(){ b.textContent = 'Select and copy'; });

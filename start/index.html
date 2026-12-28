@@ -148,8 +148,8 @@
   const FORM_ENDPOINT = 'https://formspree.io/f/xlgovwnv';
 
   const PKGS = {
-    'rewrite':   { name:'Listing rewrite', price:'$149', hours:48, h1:"Let's rewrite your listing", step2:'A seller with 6 years on Amazon checks your listing against competitors and writes your new copy.', step3:'Title, bullets, description and backend keywords within 48 hours.' },
-    'aplus':     { name:'Rewrite + A+ copy', price:'$249', hours:72, h1:"Let's build your product page copy", step2:'We write your listing and A+ copy, plus a brief for every gallery image.', step3:'Everything ready for you and your designer within 72 hours.' },
+    'rewrite':   { name:'Listing rewrite', price:'$99 one-time', hours:48, h1:"Let's rewrite your listing", step2:'A seller with 6 years on Amazon checks your listing against competitors and writes your new copy.', step3:'Title, bullets, description and backend keywords within 48 hours.' },
+    'aplus':     { name:'Rewrite + A+ copy', price:'$199 one-time', hours:72, h1:"Let's build your product page copy", step2:'We write your listing and A+ copy, plus a brief for every gallery image.', step3:'Everything ready for you and your designer within 72 hours.' },
     'holiday':   { name:'Holiday Quick Fix', price:'$79', hours:24, h1:"Let's get you gift-ready", step2:'We add a gift angle to your title and bullets without losing your ranking keywords.', step3:'Ready to paste within 24 hours.' },
     'ppc-audit': { name:'PPC audit', price:'$99', hours:48, h1:"Let's find your wasted ad spend", step2:'We analyze every search term, bid and campaign in your report.', step3:'Report and ready-to-upload fixes within 48 hours.' },
     'managed':   { name:'Managed PPC', price:'$149/month, first month $79', hours:24, h1:"Let's talk about your ads", step2:'We look at your numbers and tell you what we would change first.', step3:'You hear back within 24 hours with next steps.' }
@@ -160,6 +160,8 @@
   if (!PKGS[pkg]) pkg = 'rewrite';
   const P = PKGS[pkg];
   const paid = params.has('session_id');
+  // Form sent before payment: the payment link follows by email
+  const request = !paid && (pkg === 'managed' || params.has('request'));
   const $ = (id) => document.getElementById(id);
 
   $('eyebrow').textContent = (paid ? 'Payment received · ' : '') + P.name + ' · ' + P.price;
@@ -170,8 +172,13 @@
     $('lead').textContent = "Tell us about your account. We'll look at it and reply within 24 hours with a plan and a payment link. You pay nothing today.";
     $('ppcasinsLabel').textContent = 'The ASIN you want us to work on *';
     $('ppcasins').placeholder = 'B0XXXXXXXX';
-    if (!paid) $('doneHelp').textContent = 'Questions in the meantime? Email hello@fixmyasin.com.';
   }
+
+  if (request && pkg !== 'managed') {
+    $('lead').textContent = "Tell us about your product. We'll reply within 24 hours with a payment link. You pay nothing today.";
+    $('step3').textContent = 'Within ' + P.hours + ' hours after payment, ready to paste.';
+  }
+  if (request) $('doneHelp').textContent = 'Questions in the meantime? Email hello@fixmyasin.com.';
 
   // Show only the fieldsets for this package; required only when visible
   document.querySelectorAll('[data-for]').forEach((el) => {
@@ -205,7 +212,7 @@
     [...$('f').elements].forEach((el) => { if (el.name && visible(el) && el.value.trim()) data[el.name] = el.value.trim(); });
     data.package = P.name + ' (' + P.price + ')';
     data.stripe_session = params.get('session_id') || 'not paid via link';
-    data._subject = 'New order: ' + P.name + ' · ' + (data.brand || '');
+    data._subject = (request ? 'New request: ' : 'New order: ') + P.name + ' · ' + (data.brand || '');
     data._replyto = data.email;
 
     const btn = $('go'); btn.disabled = true; btn.textContent = 'Sending…';
@@ -216,6 +223,8 @@
       $('intro').hidden = true;
       $('doneText').textContent = pkg === 'managed'
         ? 'We’ll look at your details and email you within 24 hours with a plan and next steps.'
+        : request
+        ? 'We’ll email you a payment link within 24 hours. Your ' + P.name + ' arrives within ' + P.hours + ' hours after payment.'
         : 'Your ' + P.name.toLowerCase() + ' will arrive at ' + data.email + ' by ' + eta(P.hours) + '.';
       $('done').hidden = false;
       window.scrollTo({ top:0, behavior:'smooth' });
